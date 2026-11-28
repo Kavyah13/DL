@@ -1,0 +1,62 @@
+{
+ "Motion blur|5": {
+  "E: VGG16, all layers fine-tuned": 97.7,
+  "Control: our CNN, 64px": 96.37
+ },
+ "Motion blur|9": {
+  "E: VGG16, all layers fine-tuned": 88.74,
+  "Control: our CNN, 64px": 88.8
+ },
+ "Motion blur|15": {
+  "E: VGG16, all layers fine-tuned": 64.84,
+  "Control: our CNN, 64px": 72.51
+ },
+ "Darkness|0.5": {
+  "E: VGG16, all layers fine-tuned": 98.18,
+  "Control: our CNN, 64px": 96.28
+ },
+ "Darkness|0.3": {
+  "E: VGG16, all layers fine-tuned": 97.64,
+  "Control: our CNN, 64px": 93.89
+ },
+ "Darkness|0.15": {
+  "E: VGG16, all layers fine-tuned": 95.84,
+  "Control: our CNN, 64px": 87.98
+ },
+ "Noise|0.05": {
+  "E: VGG16, all layers fine-tuned": 74.77,
+  "Control: our CNN, 64px": 71.76
+ },
+ "Noise|0.1": {
+  "E: VGG16, all layers fine-tuned": 49.38,
+  "Control: our CNN, 64px": 44.33
+ },
+ "Noise|0.2": {
+  "E: VGG16, all layers fine-tuned": 17.82,
+  "Control: our CNN, 64px": 17.32
+ },
+ "Occlusion|0.1": {
+  "E: VGG16, all layers fine-tuned": 81.96,
+  "Control: our CNN, 64px": 84.81
+ },
+ "Occlusion|0.2": {
+  "E: VGG16, all layers fine-tuned": 49.91,
+  "Control: our CNN, 64px": 59.6
+ },
+ "Occlusion|0.3": {
+  "E: VGG16, all layers fine-tuned": 24.06,
+  "Control: our CNN, 64px": 36.25
+ },
+ "Rotation|15": {
+  "E: VGG16, all layers fine-tuned": 97.55,
+  "Control: our CNN, 64px": 95.72
+ },
+ "Rotation|30": {
+  "E: VGG16, all layers fine-tuned": 87.76,
+  "Control: our CNN, 64px": 72.19
+ },
+ "Rotation|45": {
+  "E: VGG16, all layers fine-tuned": 51.47,
+  "Control: our CNN, 64px": 32.87
+ }
+}

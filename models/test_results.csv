@@ -1,0 +1,6 @@
+,input,params,val acc %,test acc %,balanced acc %,macro F1,ms / image,MB,val - test (pts)
+Dense NN (Part 2),32x32,1715755,81.02,78.46,70.4,0.7211,0.03,6.9,2.56
+Plain CNN (Part 2),32x32,628843,87.97,87.0,81.6,0.8103,0.19,2.5,0.97
+"Improved CNN, 32px (Part 3)",32x32,629291,96.46,96.13,95.11,0.9474,0.21,2.5,0.33
+"Control: our CNN, 64px",64x64,629291,97.32,97.2,95.86,0.959,0.86,2.5,0.12
+"E: VGG16, all layers fine-tuned",64x64,15250283,98.42,98.35,98.31,0.9806,8.16,61.0,0.07

@@ -1,0 +1,8 @@
+# Never change line endings in binary files
+*.pdf  binary
+*.docx binary
+*.pptx binary
+*.pth  binary
+*.png  binary
+*.jpg  binary
+*.npz  binary

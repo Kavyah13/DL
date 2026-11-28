@@ -1,0 +1,15 @@
+# Dataset: 1.2 GB and not ours to redistribute — download it again (see README)
+dataset/
+
+# Large VGG16 weights (58 MB each) — retrain with notebook sections 23 and 25
+models/transfer/D__fine_tuned_block_5__64px.pth
+models/transfer/E__fine_tuned_ALL_of_VGG16__64px.pth
+models/transfer/*.ckpt
+
+# Office lock files, Jupyter and Python caches
+~$*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

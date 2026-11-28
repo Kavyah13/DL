@@ -1,0 +1,8 @@
+,input,trained params,total params,val acc %,balanced acc %,gap (pts),best epoch,train time (s)
+"A: frozen VGG16, 32px",32x32,142379,14857067,50.69,40.32,42.2,14,73
+"B: frozen VGG16, 64px",64x64,535595,15250283,63.37,53.77,35.9,13,243
+"D: fine-tuned block 5, 64px",64x64,7615019,15250283,81.6,75.58,15.0,9,2566
+"C: frozen to block 4, 64px",64x64,2108459,9743723,82.89,74.56,13.8,17,336
+"Our improved CNN, 32px (Part 3)",32x32,629291,629291,96.46,94.49,2.8,29,370
+"Control: our CNN, 64px",64x64,629291,629291,97.32,96.05,1.7,19,1893
+"E: fine-tuned ALL of VGG16, 64px",64x64,15250283,15250283,98.42,98.19,1.6,8,5529

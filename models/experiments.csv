@@ -1,0 +1,14 @@
+,group,val acc %,balanced acc %,worst class %,worst class,overfit gap (pts),best epoch,time (s)
+"Reference (ReLU, Adam, RGB)",Reference,84.4,80.2,40.0,Speed limit (20km/h),16.6,9,104.0
+ELU,Activation,89.3,85.2,13.3,Speed limit (20km/h),10.7,10,106.0
+Leaky ReLU,Activation,86.0,82.1,40.0,Speed limit (20km/h),14.2,9,110.0
+Sigmoid,Activation,71.1,61.2,0.0,Dangerous curve left,24.1,10,107.0
+He (Kaiming) init,Initialisation,87.0,79.9,0.0,End of no passing,12.2,10,109.0
+Xavier init,Initialisation,89.1,85.5,26.7,Speed limit (20km/h),10.8,10,114.0
+SGD (lr 0.01),Optimiser,23.4,17.2,0.0,Speed limit (20km/h),23.1,10,101.0
+SGD + Momentum 0.9 (lr 0.01),Optimiser,82.4,77.8,6.7,Speed limit (20km/h),17.2,10,101.0
+BatchNorm,Normalisation,93.6,89.0,26.7,Dangerous curve left,6.4,10,126.0
+Grayscale input,Input colour,84.9,78.1,16.7,Speed limit (20km/h),17.3,8,105.0
+Dropout 0.5,Regularisation,91.7,86.7,23.3,End of no passing,6.7,10,111.0
+Data augmentation,Regularisation,86.4,80.8,26.7,Roundabout mandatory,9.8,10,107.0
+Class-weighted loss,Class imbalance,83.9,79.9,13.3,Speed limit (20km/h),19.7,9,98.0
