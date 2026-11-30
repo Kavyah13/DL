@@ -1,17 +1,17 @@
 {
   "Dense NN (baseline)": {
-    "val_acc": 0.8102,
-    "final_train_acc": 0.9609,
-    "best_epoch": 14,
+    "val_acc": 0.8022,
+    "final_train_acc": 0.9683,
+    "best_epoch": 15,
     "params": 1715755,
-    "train_time_s": 33.8
+    "train_time_s": 10.9
   },
   "CNN from scratch": {
-    "val_acc": 0.8797,
-    "final_train_acc": 1.0,
-    "best_epoch": 15,
+    "val_acc": 0.8672,
+    "final_train_acc": 0.9961,
+    "best_epoch": 13,
     "params": 628843,
-    "train_time_s": 170.2
+    "train_time_s": 19.6
   },
   "CNN improved (BN + aug + dropout)": {
     "val_acc": 0.9646,

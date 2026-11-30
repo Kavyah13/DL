@@ -1,0 +1,6 @@
+,models,test acc %,balanced acc %,macro F1,ms / image,MB
+E + control,2.0,99.05,98.93,0.9892,0.54,63.5
+Seed ensemble: 5 improved CNNs (32px),5.0,97.13,96.28,0.9591,0.12,12.6
+E: VGG16 alone,1.0,98.66,98.61,0.9841,0.46,61.0
+Control: our CNN 64px alone,1.0,97.2,95.86,0.959,0.08,2.5
+Improved CNN 32px alone (seed 42),1.0,96.13,95.11,0.9474,0.02,2.5

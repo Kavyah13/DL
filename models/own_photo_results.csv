@@ -1,6 +1,6 @@
 file,group,true sign,has class,E says,E conf %,E correct,CNN says,CNN conf %,CNN correct
-de_wild_animals_1.jpg,Germany: in our 43 classes,Wild animals crossing,True,Wild animals crossing,99.2,True,Wild animals crossing,97.5,True
-de_wild_animals_2.jpg,Germany: in our 43 classes,Wild animals crossing,True,Wild animals crossing,67.9,True,Wild animals crossing,97.1,True
+de_wild_animals_1.jpg,Germany: in our 43 classes,Wild animals crossing,True,Wild animals crossing,100.0,True,Wild animals crossing,97.5,True
+de_wild_animals_2.jpg,Germany: in our 43 classes,Wild animals crossing,True,Wild animals crossing,57.9,True,Wild animals crossing,97.1,True
 de_double_curve.jpg,Germany: in our 43 classes,Double curve,True,Double curve,100.0,True,Double curve,99.9,True
 de_yield_1.jpg,Germany: in our 43 classes,Yield,True,Yield,100.0,True,Yield,100.0,True
 de_yield_2.jpg,Germany: in our 43 classes,Yield,True,Yield,100.0,True,Yield,100.0,True
@@ -10,41 +10,41 @@ de_priority_road_1.jpg,Germany: in our 43 classes,Priority road,True,Priority ro
 de_priority_road_2.jpg,Germany: in our 43 classes,Priority road,True,Priority road,100.0,True,Priority road,100.0,True
 de_priority_road_3.jpg,Germany: in our 43 classes,Priority road,True,Priority road,100.0,True,Priority road,100.0,True
 de_stop.jpg,Germany: in our 43 classes,Stop,True,Stop,100.0,True,Stop,100.0,True
-de_no_vehicles_1.jpg,Germany: in our 43 classes,No vehicles,True,No vehicles,99.9,True,No vehicles,99.2,True
-de_no_vehicles_2.jpg,Germany: in our 43 classes,No vehicles,True,Speed limit (50km/h),72.2,False,No vehicles,98.5,True
+de_no_vehicles_1.jpg,Germany: in our 43 classes,No vehicles,True,No vehicles,100.0,True,No vehicles,99.2,True
+de_no_vehicles_2.jpg,Germany: in our 43 classes,No vehicles,True,Speed limit (80km/h),45.3,False,No vehicles,98.5,True
 de_road_work.jpg,Germany: in our 43 classes,Road work,True,Road work,100.0,True,Road work,100.0,True
 de_traffic_signals.jpg,Germany: in our 43 classes,Traffic signals,True,Traffic signals,100.0,True,Traffic signals,100.0,True
-de_speed_50_bird.jpg,Germany: in our 43 classes,Speed limit (50km/h),True,Speed limit (50km/h),99.8,True,Speed limit (50km/h),99.9,True
+de_speed_50_bird.jpg,Germany: in our 43 classes,Speed limit (50km/h),True,Speed limit (50km/h),100.0,True,Speed limit (50km/h),99.9,True
 de_speed_70_1.jpg,Germany: in our 43 classes,Speed limit (70km/h),True,Speed limit (70km/h),100.0,True,Speed limit (70km/h),100.0,True
 de_speed_70_2.jpg,Germany: in our 43 classes,Speed limit (70km/h),True,Speed limit (70km/h),100.0,True,Speed limit (70km/h),99.6,True
 de_speed_50_far.jpg,Germany: in our 43 classes,Speed limit (50km/h),True,Speed limit (50km/h),100.0,True,Speed limit (50km/h),100.0,True
 de_speed_30_far.jpg,Germany: in our 43 classes,Speed limit (30km/h),True,Speed limit (30km/h),100.0,True,Speed limit (30km/h),99.9,True
 de_no_passing.jpg,Germany: in our 43 classes,No passing,True,No passing,100.0,True,No passing,100.0,True
-de_bicycles_crossing.jpg,Germany: in our 43 classes,Bicycles crossing,True,Beware of ice/snow,82.8,False,Beware of ice/snow,45.6,False
+de_bicycles_crossing.jpg,Germany: in our 43 classes,Bicycles crossing,True,Beware of ice/snow,99.6,False,Beware of ice/snow,45.6,False
 de_general_caution.jpg,Germany: in our 43 classes,General caution,True,General caution,100.0,True,General caution,100.0,True
-de_no_entry_cut_off.jpg,Germany: in our 43 classes,No entry,True,Keep left,46.1,False,Yield,79.4,False
-de_X_no_stopping.jpg,Germany: NOT in our 43 classes,No stopping (not in GTSRB),False,Stop,45.8,,Keep right,74.1,
-de_X_pedestrians_only.jpg,Germany: NOT in our 43 classes,Pedestrians only (not in GTSRB),False,Go straight or right,96.0,,Ahead only,85.8,
+de_no_entry_cut_off.jpg,Germany: in our 43 classes,No entry,True,Keep left,50.8,False,Yield,79.4,False
+de_X_no_stopping.jpg,Germany: NOT in our 43 classes,No stopping (not in GTSRB),False,Slippery road,70.6,,Keep right,74.1,
+de_X_pedestrians_only.jpg,Germany: NOT in our 43 classes,Pedestrians only (not in GTSRB),False,Go straight or left,97.8,,Ahead only,85.8,
 de_X_crosswalk.jpg,Germany: NOT in our 43 classes,Pedestrian crosswalk (not in GTSRB),False,Road work,100.0,,Beware of ice/snow,52.8,
 au_stop_1.jpg,"AUS/USA: same meaning, similar design",Stop,True,Stop,100.0,True,Stop,100.0,True
 au_stop_2.jpg,"AUS/USA: same meaning, similar design",Stop,True,Stop,100.0,True,Stop,100.0,True
-au_stop_3_railway.jpg,"AUS/USA: same meaning, similar design",Stop,True,Stop,100.0,True,Stop,100.0,True
-au_give_way_1.jpg,"AUS/USA: same meaning, similar design",Give way (= Yield),True,Children crossing,99.2,False,Yield,100.0,True
+au_stop_3_railway.jpg,"AUS/USA: same meaning, similar design",Stop,True,Stop,99.9,True,Stop,100.0,True
+au_give_way_1.jpg,"AUS/USA: same meaning, similar design",Give way (= Yield),True,Yield,55.0,True,Yield,100.0,True
 au_give_way_2.jpg,"AUS/USA: same meaning, similar design",Give way (= Yield),True,Yield,100.0,True,Yield,100.0,True
 au_give_way_3.jpg,"AUS/USA: same meaning, similar design",Give way (= Yield),True,Yield,100.0,True,Yield,100.0,True
 au_no_entry.jpg,"AUS/USA: same meaning, similar design",No entry,True,Stop,99.9,False,No entry,69.0,True
-au_speed_60.jpg,"AUS/USA: same meaning, similar design",Speed limit (60km/h),True,Speed limit (50km/h),64.6,False,Speed limit (60km/h),85.1,True
-au_speed_80_1.jpg,"AUS/USA: same meaning, similar design",Speed limit (80km/h),True,Speed limit (80km/h),54.7,True,Speed limit (80km/h),100.0,True
-au_speed_80_2.jpg,"AUS/USA: same meaning, similar design",Speed limit (80km/h),True,Speed limit (80km/h),98.8,True,Speed limit (80km/h),100.0,True
-au_children.jpg,"AUS/USA: same meaning, different design",Children crossing (yellow diamond),True,Children crossing,74.7,True,Speed limit (30km/h),47.6,False
-au_traffic_signals.jpg,"AUS/USA: same meaning, different design",Traffic signals (yellow diamond),True,Yield,10.3,False,Priority road,99.8,False
-au_slippery.jpg,"AUS/USA: same meaning, different design",Slippery road (yellow diamond),True,Slippery road,70.1,True,Priority road,99.5,False
-au_kangaroo.jpg,"AUS/USA: same meaning, different design","Kangaroos (= Wild animals, yellow diamond)",True,Priority road,54.5,False,Priority road,100.0,False
-us_stop_1_graffiti.jpg,"AUS/USA: same meaning, similar design",Stop,True,Speed limit (20km/h),27.0,False,Priority road,72.0,False
+au_speed_60.jpg,"AUS/USA: same meaning, similar design",Speed limit (60km/h),True,Speed limit (60km/h),100.0,True,Speed limit (60km/h),85.1,True
+au_speed_80_1.jpg,"AUS/USA: same meaning, similar design",Speed limit (80km/h),True,Speed limit (80km/h),97.9,True,Speed limit (80km/h),100.0,True
+au_speed_80_2.jpg,"AUS/USA: same meaning, similar design",Speed limit (80km/h),True,Speed limit (80km/h),100.0,True,Speed limit (80km/h),100.0,True
+au_children.jpg,"AUS/USA: same meaning, different design",Children crossing (yellow diamond),True,Children crossing,97.4,True,Speed limit (30km/h),47.6,False
+au_traffic_signals.jpg,"AUS/USA: same meaning, different design",Traffic signals (yellow diamond),True,Road work,67.1,False,Priority road,99.8,False
+au_slippery.jpg,"AUS/USA: same meaning, different design",Slippery road (yellow diamond),True,Slippery road,98.9,True,Priority road,99.5,False
+au_kangaroo.jpg,"AUS/USA: same meaning, different design","Kangaroos (= Wild animals, yellow diamond)",True,Priority road,64.0,False,Priority road,100.0,False
+us_stop_1_graffiti.jpg,"AUS/USA: same meaning, similar design",Stop,True,Stop,68.9,True,Priority road,72.0,False
 us_stop_2.jpg,"AUS/USA: same meaning, similar design",Stop,True,Stop,100.0,True,Stop,100.0,True
 us_yield_1.jpg,"AUS/USA: same meaning, similar design",Yield,True,Yield,100.0,True,Yield,100.0,True
 us_yield_2_night.jpg,"AUS/USA: same meaning, similar design",Yield,True,Yield,100.0,True,Yield,100.0,True
-us_bicycle.jpg,"AUS/USA: same meaning, different design",Bicycles (yellow diamond),True,Speed limit (30km/h),33.6,False,Priority road,98.9,False
-us_deer.jpg,"AUS/USA: same meaning, different design","Deer crossing (= Wild animals, yellow diamond)",True,Priority road,89.7,False,Priority road,100.0,False
-us_speed_limit_30mph.jpg,"AUS/USA: same meaning, different design",Speed limit 30 mph (white rectangle),True,Speed limit (30km/h),71.9,True,Speed limit (20km/h),88.3,False
-us_55_mph_plate.jpg,AUS/USA: no matching class,55 M.P.H. plate (no GTSRB match),False,Stop,12.1,,Priority road,100.0,
+us_bicycle.jpg,"AUS/USA: same meaning, different design",Bicycles (yellow diamond),True,Speed limit (80km/h),38.0,False,Priority road,98.9,False
+us_deer.jpg,"AUS/USA: same meaning, different design","Deer crossing (= Wild animals, yellow diamond)",True,Priority road,100.0,False,Priority road,100.0,False
+us_speed_limit_30mph.jpg,"AUS/USA: same meaning, different design",Speed limit 30 mph (white rectangle),True,Speed limit (30km/h),99.5,True,Speed limit (20km/h),88.3,False
+us_55_mph_plate.jpg,AUS/USA: no matching class,55 M.P.H. plate (no GTSRB match),False,Speed limit (30km/h),24.8,,Priority road,100.0,

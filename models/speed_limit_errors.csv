@@ -1,0 +1,4 @@
+model,speed-limit test images,errors,read as a HIGHER limit,read as a lower limit,read as another sign
+E (VGG16),4170,77,53,19,5
+Control (our CNN),4170,111,39,70,2
+Ensemble,4170,62,44,17,1

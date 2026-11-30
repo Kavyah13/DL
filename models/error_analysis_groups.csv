@@ -1,0 +1,6 @@
+images that are,% of all test images,% of E (VGG16) errors,% of Control (our CNN) errors,% of Ensemble errors
+very dark (< 40),21.3,22.5,37.0,33.3
+small (< 35 px),28.7,60.9,46.0,64.2
+blurriest third,33.8,42.0,50.8,50.8
+rare classes,9.7,13.0,17.8,15.8
+flagged by outlier rule,2.4,3.0,9.6,1.7

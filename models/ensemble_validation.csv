@@ -1,0 +1,9 @@
+,models,val acc %,balanced acc %,parameters
+E + control,2.0,98.72,98.18,15879574.0
+E + control + seed ensemble,7.0,98.66,97.83,19026029.0
+E: VGG16 alone,1.0,98.55,98.31,15250283.0
+E + control + improved CNN 32px,3.0,98.47,97.48,16508865.0
+Control + seed ensemble (no VGG16),6.0,97.88,96.56,3775746.0
+Seed ensemble: 5 improved CNNs (32px),5.0,97.49,96.16,3146455.0
+Control: our CNN 64px alone,1.0,97.32,96.05,629291.0
+Improved CNN 32px alone (seed 42),1.0,96.46,94.49,629291.0
