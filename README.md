@@ -13,15 +13,18 @@ learning with VGG16, and test the final models on the official test set, on dama
 | Dense network (baseline) | 81.0% | 78.5% |
 | CNN from scratch | 88.0% | 87.0% |
 | Improved CNN, 32 × 32 | 96.5% | 96.1% |
-| **Improved CNN, 64 × 64** (recommended: 8× faster, 24× smaller) | 97.3% | **97.2%** |
-| **VGG16, all layers fine-tuned** (most accurate) | 98.4% | **98.35%** |
+| **Improved CNN, 64 × 64** (recommended without a GPU: 9.5× faster on a CPU, 24× smaller) | 97.3% | **97.2%** |
+| **VGG16, all layers fine-tuned** (most accurate; recommended with a GPU) | 98.4% | **98.35%** |
+
+All results come from our CPU run (16 cores). Training was also timed on a Tesla T4 GPU (Google Colab): 8–11× faster for the
+CNNs, e.g. full VGG16 fine-tuning took 8.3 minutes instead of 92.
 
 ## Repository contents
 
 | Path | Contents |
 |---|---|
 | `Traffic_Sign_Recognition_CNN.ipynb` | The complete project: data analysis, models, experiments, evaluation and conclusions |
-| `Traffic_Sign_Recognition_CNN.pptx` | Presentation (13 slides) |
+| `Traffic_Sign_Recognition_CNN.pptx` | Presentation (14 slides) |
 | `Study_Guide_Traffic_Sign_CNN.docx` | Study guide: the project, the code and the theory behind it |
 | `Traffic_Sign_Recognition_Proposal.pdf` | Project proposal |
 | `figures/` | All charts produced by the notebook |
