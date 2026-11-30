@@ -1,0 +1,7 @@
+version,val acc %,balanced acc %,gap (pts),best epoch,vs improved (pts),95% range
+Improved CNN (all parts),96.46,94.49,2.8,29,—,—
+Without BatchNorm,92.22,89.59,6.3,22,-4.25,-6.05 to -2.63
+Without augmentation,95.85,92.85,4.2,27,-0.61,-1.77 to 0.54
+Without dropout,95.42,93.15,4.6,22,-1.04,-1.90 to -0.28
+Without cosine schedule,96.52,94.8,3.3,22,0.06,-0.61 to 0.84
+Dropout 0.5 instead of 0.3,96.85,94.98,1.4,20,0.39,-0.37 to 1.28

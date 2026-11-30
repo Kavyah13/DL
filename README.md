@@ -3,7 +3,8 @@
 Deep Learning group project — Kavyah, Jai, Eashaan, Gurpreet Singh
 
 We classify cropped photos of traffic signs into **43 classes** using the German Traffic Sign Recognition Benchmark (GTSRB).
-We compare a dense baseline with a CNN, run 12 controlled experiments with the techniques from the course, evaluate transfer
+We compare a dense baseline with a CNN, run 12 controlled experiments with the techniques from the course (plus follow-up checks
+of the final recipe: adding ELU or Xavier initialisation, and removing one part at a time), evaluate transfer
 learning with VGG16, and test the final models on the official test set, on damaged images and on 49 photos from outside the dataset.
 
 ## Results
@@ -26,6 +27,8 @@ CNNs, e.g. full VGG16 fine-tuning took 8.3 minutes instead of 92.
 | `Traffic_Sign_Recognition_CNN.ipynb` | The complete project: data analysis, models, experiments, evaluation and conclusions |
 | `Traffic_Sign_Recognition_CNN.pptx` | Presentation (14 slides) |
 | `Study_Guide_Traffic_Sign_CNN.docx` | Study guide: the project, the code and the theory behind it |
+| `Notebook_Walkthrough.docx` | Section-by-section explanation of the notebook: what each part does, uses and outputs, and why we chose it |
+| `Concepts_to_Learn.docx` | The deep-learning concepts used in the project, explained in simple language |
 | `Traffic_Sign_Recognition_Proposal.pdf` | Project proposal |
 | `figures/` | All charts produced by the notebook |
 | `models/` | Trained model weights and result tables (see note below) |
