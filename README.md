@@ -28,7 +28,7 @@ notebook was run on Google Colab with a Tesla T4 GPU.
 | Path | Contents |
 |---|---|
 | `FINAL.ipynb` | The complete project: business problem, data analysis, models, tuning, evaluation and conclusions |
-| `Traffic_Sign_Recognition_CNN.pptx` | Presentation (16 slides + 3 backup slides) |
+| `Traffic_Sign_Recognition_CNN.pptx` | Presentation (13 slides) |
 | `Presentation_Script.docx` | Who presents which slides, the spoken script and likely questions |
 | `Study_Guide_Traffic_Sign_CNN.docx` | Study guide: the project, the code and the theory behind it |
 | `Notebook_Walkthrough.docx` | Section-by-section explanation of the notebook: what each part does, uses and outputs, and why we chose it |
