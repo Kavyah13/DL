@@ -28,6 +28,7 @@ CNNs, e.g. full VGG16 fine-tuning took 8.3 minutes instead of 92.
 | `Traffic_Sign_Recognition_CNN.pptx` | Presentation (14 slides) |
 | `Study_Guide_Traffic_Sign_CNN.docx` | Study guide: the project, the code and the theory behind it |
 | `Notebook_Walkthrough.docx` | Section-by-section explanation of the notebook: what each part does, uses and outputs, and why we chose it |
+| `Presentation_Script.docx` | Who presents which slides, the spoken script and likely questions |
 | `Concepts_to_Learn.docx` | The deep-learning concepts used in the project, explained in simple language |
 | `Traffic_Sign_Recognition_Proposal.pdf` | Project proposal |
 | `figures/` | All charts produced by the notebook |
